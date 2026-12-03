@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bwcrestoration.com/sitemap.xml
